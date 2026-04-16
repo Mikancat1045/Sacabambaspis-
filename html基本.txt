@@ -1,0 +1,14 @@
+<DOCTYPE html>
+  <html lang="ja">
+    <style>
+      .body{
+        background-image: url("https://pro.foto.ne.jp/free/img/images_big_420/wtr0053-024.jpg");
+      }
+    </style>
+    <body>
+      //*内容*
+    </body>
+    <script>
+      
+    </script>
+  </html>
